@@ -1,3 +1,4 @@
+import {pageMetadata} from "./data/seo";
 import BusinessContact from "./components/BusinessContact";
 import {location} from "./data/location";
 import ServiceTiles from "./components/ServiceTiles";
@@ -29,3 +30,5 @@ export default function Home() {
     </>
   );
 }
+
+export const metadata=pageMetadata("/","Calle 82 Nails & Beauty Spa","Manicure, pedicure and spa services in Jackson Heights, New York.");
