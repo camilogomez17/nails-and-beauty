@@ -23,6 +23,7 @@ function Fullscreen({ english }: { english: boolean }) {
       const wrapper = L.DomUtil.create("div", "leaflet-bar bluethree-fullscreen");
       const button = L.DomUtil.create("button", "", wrapper);
       button.type = "button";
+      button.disabled = !document.fullscreenEnabled;
       button.textContent = "⛶";
       button.title = english ? "Toggle fullscreen" : "Pantalla completa";
       button.setAttribute("aria-label", button.title);
@@ -48,6 +49,7 @@ function Fullscreen({ english }: { english: boolean }) {
 
 
 export default function BusinessMap({places,english=false}:{places:MapPlace[];english?:boolean}){
+if(!places.length)return null;
 return <MapContainer className="bluethree-leaflet" center={places[0].position} zoom={places.length>1?19:17} zoomControl={false} scrollWheelZoom={false}>
 <TileLayer url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'/>
 <ZoomControl position="bottomright" zoomInTitle={english?"Zoom in":"Acercar"} zoomOutTitle={english?"Zoom out":"Alejar"}/>
