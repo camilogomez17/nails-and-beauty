@@ -77,3 +77,18 @@
 @media(min-width:768px){.site-header .header-inner{flex-wrap:wrap;gap:12px 24px}.site-header .main-nav{flex:1 1 auto;flex-wrap:wrap;justify-content:center}.hotel-search-inner{gap:16px}}
 @media(max-width:767px){.filmstrip-slide.is-current{aspect-ratio:16/10}.filmstrip-slide.is-current img{object-position:center}.category-tabs{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px}.category-tabs button{flex:none;scroll-snap-align:start}.google-maps-reviews{text-align:center;justify-items:center}.google-maps-review-brand{justify-content:center}.site-header .header-actions{max-width:65%}.site-header .header-cta{overflow-wrap:anywhere}.hotel-search-name{font-size:clamp(18px,5vw,28px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Consistent typography and local brand accents. */
+:root{--section-space:clamp(24px,4vw,56px);--content-gutter:clamp(16px,3vw,32px)}
+main h1,main h2,main h3{text-wrap:balance;overflow-wrap:break-word}
+main p{line-height:1.65}
+.section-heading h2,.hotel-home .services-section h2,.amenities-heading{color:var(--business-accent);line-height:1.2}
+.hotel-utility-tabs button.is-active{color:var(--business-accent);border-bottom-color:var(--business-accent)}
+.filmstrip-thumb.is-active{border-color:var(--business-accent)}
+.amenities-all-button{border-color:var(--business-accent)}
+.business-contact .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-block:16px}
+.business-contact .contact-actions .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;background:var(--business-accent);color:white;text-decoration:none;border-radius:4px;text-align:center;overflow-wrap:anywhere}
+.business-contact .contact-actions .button:hover{text-decoration:underline}
+.site-footer .footer-help h2,.site-footer .footer-column h3{color:inherit}
+main :is(a,button):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:767px){.business-contact .contact-actions .button{flex:1 1 140px}.section-heading h2{font-size:clamp(24px,6vw,32px)}.hotel-overview-split .filmstrip-intro,.hotel-overview-split>.services-section{padding-block:var(--section-space)}}
