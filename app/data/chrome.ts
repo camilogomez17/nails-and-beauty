@@ -26,8 +26,8 @@ export const business = {
     "label": "Call salon"
   },
   "subtitle": {
-    "href": "https://www.google.com/maps/search/?api=1&query=82-08%20Roosevelt%20Ave.",
-    "label": "82-08 Roosevelt Ave."
+    "href": "/contact",
+    "label": "82-08 Roosevelt Ave, Jackson Heights, NY 11372, USA"
   },
   "directoryUrl": "https://calle-82-linktree.vercel.app/",
   "directoryLabel": "Business directory",
