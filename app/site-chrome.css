@@ -163,3 +163,83 @@
 
 
 .site-header .brand{display:flex;align-items:center;flex-shrink:0}.site-header .header-inner{display:flex;align-items:center;justify-content:space-between;min-height:76px;max-width:1280px;margin:auto;width:100%}.site-header .header-cta{white-space:nowrap}.hotel-search-identity .hotel-search-name,.hotel-search-identity a{color:var(--business-accent)}.hotel-search-identity .hotel-search-name{overflow-wrap:anywhere}.site-footer{background:#fff;color:var(--business-accent);padding:0;text-align:left;align-items:stretch}.site-footer .footer-inner{display:block;width:100%;max-width:1280px;margin:auto;padding:32px}.site-footer .footer-split{display:grid}.site-footer .footer-main{display:grid}.site-footer .footer-column{display:flex;flex-direction:column}.site-footer .footer-bottom{display:flex;justify-content:space-between}.site-header .hotel-top-navigation .directory-link{margin-left:auto;font-size:13px;color:var(--business-accent)}@media(max-width:767px){.site-header .brand-logo{width:76px;height:76px}.site-header .header-inner{gap:12px}.site-header .header-cta{font-size:12px;padding:9px 12px}.hotel-search-inner{flex-direction:column;align-items:stretch;gap:12px}.hotel-search-identity{text-align:center;flex:auto;min-width:0}.hotel-search-widget{padding:20px}.site-footer .footer-split{grid-template-columns:1fr}.site-footer .footer-inner{padding:24px 20px}.site-footer .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.button-dark{background:var(--blue);color:#fff}
+.button-dark:hover{background:var(--blue-dark)}
+.section-wrap{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
+.section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:30px}
+.section-heading .eyebrow{margin-bottom:12px}
+.section-heading>p{max-width:420px;font-size:15px;line-height:1.65;color:var(--muted);margin:0 0 4px}
+.button-outline{border:1px solid var(--blue);color:var(--blue);background:#fff}
+.button-outline:hover{background:var(--blue-light)}
+.room-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.room-card{border:1px solid var(--line);background:white}
+.room-card img{width:100%;height:210px;object-fit:cover;display:block}
+.room-card>div{padding:15px}
+.room-card h3{font-size:16px;color:var(--blue-dark);margin:0 0 8px}
+.room-card a{font-size:12px;color:var(--blue);font-weight:700}
+.room-more{text-align:right}
+ .room-grid{grid-template-columns:repeat(2,1fr)}
+ .room-grid{gap:9px}
+ .room-card img{height:150px}
+ .room-card>div{padding:11px}
+ .room-card h3{font-size:14px}
+ .room-card a{font-size:11px}
+.filmstrip-hero{position:relative;margin:0 0 48px;overflow:hidden}
+.filmstrip-frame{position:relative;margin:16px 0 0;overflow:hidden}
+.filmstrip-track{display:flex;justify-content:center;align-items:center;gap:16px;width:max-content;position:relative;left:50%;transform:translateX(-50%)}
+.filmstrip-slide{display:block;flex:none;width:min(768px,70vw);height:auto;aspect-ratio:3/2;padding:0;border:0;border-radius:8px;overflow:hidden;background:#e9edf0;cursor:pointer}
+.filmstrip-slide img{display:block;width:100%;height:100%;object-fit:cover}
+.filmstrip-slide:not(.is-current){opacity:.88}
+.filmstrip-arrow{position:absolute;z-index:5;top:42%;transform:translateY(-50%);display:grid;place-items:center;width:52px;height:52px;padding:0;border:0;background:rgba(255,255,255,.92);color:#002f61;font-size:46px;line-height:1;cursor:pointer;box-shadow:0 2px 12px #0002}
+.filmstrip-prev{left:0;border-radius:0 5px 5px 0}.filmstrip-next{right:0;border-radius:5px 0 0 5px}
+.filmstrip-arrow:hover{background:#fff}
+.filmstrip-count{position:absolute;right:14px;bottom:12px;z-index:6;background:#fff;color:#172b40;border:0;border-radius:4px;padding:5px 12px;font-size:13px;cursor:pointer}
+.filmstrip-intro{position:relative;z-index:7;max-width:1120px;margin:-110px auto 0;padding:56px 70px 60px;text-align:center;background:#fff;border-radius:10px;box-shadow:0 12px 35px rgba(0,0,0,.13)}
+.filmstrip-intro h2{font-family:var(--site-font);font-weight:500;font-size:clamp(30px,4vw,48px);line-height:1.16;color:#202b36;margin:0 0 24px}
+.filmstrip-intro p{font-size:clamp(15px,1.6vw,19px);line-height:1.65;color:#3f4b56;max-width:970px;margin:0 auto}
+.filmstrip-thumbnails{max-width:1120px;margin:25px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.filmstrip-thumb{padding:0;border:3px solid transparent;border-radius:6px;overflow:hidden;aspect-ratio:3/2;background:#e9edf0;cursor:pointer}
+.filmstrip-thumb.is-active{border-color:#002f61}.filmstrip-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.hotel-utility-rail{background:#fff;border-top:1px solid #e5e5e5;border-bottom:1px solid #e5e5e5}
+.hotel-utility-inner{max-width:1280px;margin:0 auto;padding:7px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:13px;line-height:1.3}
+.filmstrip-hero{display:flex;flex-direction:column;gap:24px}
+.filmstrip-frame{order:2;margin:0;isolation:isolate}
+.filmstrip-intro{order:1;position:static;z-index:auto;margin:0 auto;padding:28px 24px 0;max-width:1120px;background:transparent;border-radius:0;box-shadow:none}
+.filmstrip-thumbnails{order:3;margin:0 auto}
+.filmstrip-arrow{top:50%}
+.hotel-utility-rail{background:#e9eff3;border-color:#d6e0e8}
+.hotel-utility-inner{background:transparent}
+.hotel-utility-mobile{display:none;background:#e9eff3;border-bottom:1px solid #d6e0e8}
+.hotel-utility-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid #cfdce5}
+.hotel-utility-tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:58px;padding:6px 8px 4px;border:0;border-bottom:4px solid transparent;background:transparent;color:#31495b;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.hotel-utility-tabs button>span{font-size:19px;line-height:1}
+.hotel-utility-tabs button.is-active{border-bottom-color:#003b71;color:#003b71}
+.hotel-utility-tabs button:focus-visible{outline:2px solid #003b71;outline-offset:-3px}
+.hotel-utility-panel{min-height:44px;padding:10px 20px;text-align:center}
+.hotel-utility-panel[hidden]{display:none}
+.filmstrip-hero{display:block;margin:0;overflow:hidden}
+.filmstrip-frame{margin:0}
+.filmstrip-intro{display:block;position:static;max-width:1120px;margin:0 auto;padding:36px 24px 42px;background:transparent;box-shadow:none;border-radius:0;text-align:center}
+.filmstrip-thumbnails{margin:25px auto}
+ .filmstrip-hero,.filmstrip-frame,.filmstrip-track{max-width:100%}
+ .filmstrip-intro{padding:24px 20px 28px}
+ .filmstrip-intro p{max-width:100%;overflow-wrap:anywhere}
+.home-intro-actions{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.room-card h3,.blue-room-body h2,.home-room-card h3{text-transform:capitalize}
+.hotel-overview-split{display:grid;grid-template-columns:minmax(0,1fr);max-width:1280px;margin:0 auto}
+.hotel-overview-info{min-width:0}
+ .hotel-overview-split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;padding:24px;gap:32px}
+ .hotel-overview-info .hotel-utility-inner{flex-wrap:wrap;justify-content:flex-start;gap:12px 20px;padding:12px 16px}
+ .hotel-overview-info .utility-contact{flex:1 1 100%;justify-content:flex-start;flex-wrap:wrap;gap:8px 20px}
+ .hotel-overview-info .filmstrip-intro{text-align:left;padding:24px 0}
+ .hotel-overview-info .home-intro-actions{justify-content:flex-start}
+ .hotel-overview-split>.services-section{min-width:0;padding:0 0 24px 24px;border-left:1px solid #d6e0e8}
+ .hotel-overview-split .hotel-amenity-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hotel-overview-split .filmstrip-intro h2,.hotel-overview-split .services-section h2{font-family:var(--site-font);font-weight:700;color:#003b71;font-size:clamp(24px,2.5vw,32px);line-height:1.2;letter-spacing:normal;margin:0 0 16px}
+.hotel-overview-split .filmstrip-intro p{font-family:var(--site-font);font-size:16px;line-height:22px;color:#0a0a0a;font-weight:400}
+.section-wrap{max-width:var(--content-max);padding-inline:var(--content-gutter)}
+.room-card h3,.blue-room-body h2,.home-room-card h3,.blue-rooms-page h3{text-transform:capitalize}
+.hotel-utility-inner{line-height:1.5;gap:16px}
+.hotel-utility-rail,.hotel-utility-mobile{border-color:var(--bluethree-border)}
+.hotel-home{background:var(--paper,#fff)}.hotel-overview-split{display:grid;grid-template-columns:minmax(0,1fr);max-width:1280px;margin:0 auto}.hotel-overview-info{min-width:0}.hotel-overview-split .filmstrip-intro{padding:24px}.hotel-overview-split .filmstrip-intro h2{font-family:var(--site-font);font-weight:700;color:var(--business-accent);font-size:clamp(24px,2.5vw,32px);line-height:1.2;margin:0 0 16px}.hotel-overview-split .filmstrip-intro p{font-family:var(--site-font);font-size:16px;line-height:22px}.hotel-overview-split>.services-section{min-width:0;padding:24px}.filmstrip-hero{overflow:hidden}.filmstrip-slide img{object-fit:cover}.section-wrap{max-width:1200px;margin:0 auto;padding-inline:32px}@media(min-width:1024px){.hotel-overview-split{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:start;padding:24px;gap:32px}.hotel-overview-split>.services-section{padding:0 0 24px 24px;border-left:1px solid #d6e0e8}.hotel-overview-split .filmstrip-intro{text-align:left;padding:24px 0}.hotel-overview-info .home-intro-actions{justify-content:flex-start}}@media(max-width:767px){.section-wrap{padding-inline:20px}.filmstrip-track{grid-template-columns:1fr!important}.filmstrip-slide:not(.is-current){display:none}.filmstrip-slide.is-current{width:100%}.filmstrip-thumbnails{grid-template-columns:repeat(2,minmax(0,1fr))}.hotel-overview-split .filmstrip-intro{text-align:center}}
