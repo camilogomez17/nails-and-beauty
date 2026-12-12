@@ -1,0 +1,165 @@
+:root{--business-accent:#132039}
+
+:root{--shell-blue:var(--business-accent);--shell-blue-hover:var(--business-accent);--shell-line:#e5e5e5;--shell-max:1280px;--blue:var(--business-accent);--blue-dark:var(--business-accent);--blue-mid:var(--business-accent);--site-font:Arial,sans-serif;--type-sm:14px;--bluethree-radius:4px;--bluethree-border:#e5e5e5}
+.site-header{min-height:82px;padding:0 max(calc((100% - 1200px)/2),5%);display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.brand-mark{width:42px;height:42px;border:2px solid var(--blue);display:grid;place-items:center;font-size:22px;font-weight:700;position:relative;letter-spacing:-2px}
+.brand-mark span{font-size:12px;position:absolute;right:4px;bottom:1px;color:var(--blue-mid);letter-spacing:0}
+.site-footer{padding:40px 6% 25px;background:var(--blue-dark);color:#fff;display:flex;flex-direction:column;align-items:center;text-align:center}
+.site-footer>p{font-size:16px;color:#e1edf5;margin:16px 0}
+.site-footer>small{font-size:11px;color:#d1e0eb;line-height:1.7}
+.site-header{position:sticky;top:0;z-index:50;padding:0 32px;min-height:76px;background:#fff;border-bottom:1px solid var(--shell-line)}
+.header-inner{width:100%;max-width:var(--shell-max);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:32px;min-height:76px}
+.site-header .brand{gap:12px}
+.site-header .brand-mark{width:44px;height:44px}
+.site-header .brand-name{font-size:15px;letter-spacing:1.25px;color:var(--shell-blue)}
+.site-header .brand-name small{font-size:10px;letter-spacing:1.05px}
+.site-header .main-nav{display:flex;align-items:center;justify-content:center;gap:clamp(15px,2.2vw,32px);margin-left:auto}
+.site-header .main-nav a{display:inline-flex;align-items:center;min-height:76px;font-size:14px;font-weight:600;color:#252525;white-space:nowrap;border-bottom:3px solid transparent;padding-top:3px;transition:color .15s,border-color .15s}
+.site-header .main-nav a:hover,.site-header .main-nav a:focus-visible{color:var(--shell-blue);border-bottom-color:var(--shell-blue);text-decoration:none}
+.header-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.site-header .header-cta{background:var(--shell-blue);border:1px solid var(--shell-blue);color:#fff;border-radius:4px;padding:12px 21px;font-size:14px;font-weight:700}
+.site-header .header-cta:hover{background:var(--shell-blue-hover)}
+.menu-toggle{display:none;width:42px;height:42px;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px solid #cdd5df;border-radius:4px;background:#fff;color:var(--shell-blue);cursor:pointer}
+.menu-toggle span{display:block;width:19px;height:2px;background:currentColor}
+.site-footer{display:block;text-align:left;padding:60px 32px 0;background:var(--shell-blue);color:#fff}
+.footer-inner{max-width:var(--shell-max);margin:0 auto;width:100%}
+.footer-main{display:grid;grid-template-columns:minmax(230px,1.65fr) repeat(3,minmax(130px,1fr));gap:clamp(24px,4vw,64px);padding-bottom:52px}
+.footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.footer-column h3{font-size:15px;line-height:1.4;font-weight:700;margin:0 0 9px;color:#fff}
+.footer-column a{font-size:13px;line-height:1.5;color:#e1edf6}
+.footer-column a:hover,.footer-map-link:hover,.footer-bottom a:hover{text-decoration:underline;text-underline-offset:4px;color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-top:1px solid #ffffff45}
+.footer-bottom small,.footer-bottom a{font-size:12px;line-height:1.6;color:#d2e0ee}
+.hotel-search-widget{position:relative;z-index:30;background:#fff;border-bottom:1px solid #e5e5e5;padding:24px 32px 17px}
+.hotel-search-inner{max-width:1280px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.hotel-search-identity{min-width:240px;flex:1 1 310px}
+.hotel-search-identity .hotel-search-name{font-family:var(--site-font);font-weight:700;color:#003b71;font-size:clamp(23px,2vw,30px);line-height:1.25;margin:0 0 10px}
+.hotel-search-identity a{font-size:13px;color:#003b71;text-decoration:underline;text-underline-offset:3px;line-height:1.5}
+.hotel-search-widget{padding-top:24px;padding-bottom:22px}
+.hotel-search-inner{gap:24px}
+.brand-logo{display:block;width:44px;height:44px;object-fit:contain;flex-shrink:0}
+.site-header .brand-logo,.footer-brand .brand-logo{width:88px;height:88px;object-fit:contain}
+.site-header .main-nav{margin-left:0;margin-right:auto}
+.site-header .header-actions{margin-left:auto}
+.site-header{position:relative;display:flex;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:0;padding:0}
+.site-footer{padding:0}
+.site-footer .footer-inner{box-sizing:border-box;max-width:calc(var(--shell-max) + 64px);padding:60px 32px 0}
+.footer-breadcrumbs{background:#fff;color:var(--blue);border-top:1px solid var(--line);width:100%}
+.footer-breadcrumbs-inner{max-width:calc(var(--shell-max) + 64px);margin:0 auto;padding:16px 32px;box-sizing:border-box}
+.footer-breadcrumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0;list-style:none;margin:0;padding:0;font-size:14px;line-height:1.5}
+.footer-breadcrumbs li{display:flex;align-items:center;gap:8px}
+.footer-breadcrumbs li+li{margin-left:8px}
+.footer-breadcrumbs a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.footer-breadcrumbs a:hover{color:var(--blue-mid)}
+.footer-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,4vw,64px);align-items:start;padding-bottom:40px}
+.footer-split .footer-main{grid-template-columns:repeat(3,minmax(0,1fr));padding-bottom:0;gap:24px}
+.footer-split .footer-column:last-child{grid-column:auto}
+.site-footer{background:var(--white,#fff);color:var(--blue,#003b71);border-top:1px solid var(--line)}
+.site-footer .footer-inner{padding-top:24px}
+.site-footer .footer-split{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding-bottom:40px}
+.site-footer .footer-help h2{font-size:22px;font-weight:600;line-height:1.4;margin:0 0 16px;color:var(--blue)}
+.site-footer .footer-split .footer-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+.site-footer .footer-column{gap:8px}
+.site-footer .footer-column a,.site-footer .footer-bottom a{color:var(--blue);font-size:14px;text-decoration:underline;text-underline-offset:2px}
+.site-footer .footer-bottom{border-color:var(--line);color:var(--blue)}
+.site-footer .footer-column a:hover,.site-footer .footer-bottom a:hover{color:var(--blue-dark,#002b55);text-decoration:underline}
+.site-footer .footer-breadcrumbs{border-bottom:1px solid var(--line)}
+.site-footer .footer-help h2{font-size:16px;margin-bottom:11px}
+.site-footer .footer-column a,.site-footer .footer-bottom a{font-size:var(--type-sm);line-height:24px}
+.site-header .header-cta{border-radius:var(--bluethree-radius)}
+.site-footer .footer-breadcrumbs{border-color:var(--bluethree-border)}
+.site-footer .footer-column a{line-height:24px;text-underline-offset:3px}
+.site-footer .footer-legal { padding: 12px 20px 18px; max-width: 1200px; margin: 0 auto; font-size: 12px; line-height: 1.6; text-align: center; color: #c5cbd2; }
+.site-footer .footer-legal-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 4px 18px; }
+.site-footer .footer-legal details { max-width: 100%; min-width: 0; }
+.site-footer .footer-legal summary, .site-footer .footer-legal a { color: inherit; font-size: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.site-footer .footer-legal summary { list-style: none; }
+.site-footer .footer-legal summary::-webkit-details-marker { display: none; }
+.site-footer .footer-legal summary:focus-visible, .site-footer .footer-legal a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.site-footer .footer-legal-copy { max-width: 680px; padding: 12px 0; text-align: start; overflow-wrap: anywhere; }
+.site-footer .footer-legal p { margin: 8px 0 0; font-size: inherit; color: inherit; }
+.site-header{position:relative;display:flex;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:0;padding:0}
+
+.hotel-top-navigation {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  min-height: 52px;
+  padding: 4px clamp(12px, 3vw, 40px);
+  border-bottom: 1px solid var(--shell-line);
+  background: #fff;
+  color: #252525;
+}
+
+.site-header .header-inner {
+  box-sizing: border-box;
+  padding: 0 clamp(12px, 3vw, 40px);
+}
+
+@media (min-width: 768px) {
+  .site-header .main-nav {
+    min-width: 0;
+    justify-content: flex-start;
+    gap: clamp(10px, 1.5vw, 24px);
+    overflow-x: auto;
+  }
+
+  .site-header .main-nav a {
+    flex: 0 0 auto;
+    font-size: clamp(12px, 1.2vw, 14px);
+  }
+}
+
+@media (max-width: 767px) {
+  .site-header .hotel-top-navigation {
+    justify-content: space-between;
+  }
+
+  .site-header .hotel-top-navigation .menu-toggle {
+    display: flex;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 0;
+    background: transparent;
+  }
+
+  .site-header .header-inner .main-nav {
+    display: none;
+    position: absolute;
+    inset: 52px auto auto 0;
+    z-index: 100;
+    box-sizing: border-box;
+    min-width: min(240px, 100%);
+    max-width: 100%;
+    max-height: calc(100dvh - 52px);
+    width: auto;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    margin: 0;
+    padding: 8px 20px;
+    overflow-y: auto;
+    border: 1px solid var(--shell-line);
+    background: #fff;
+    box-shadow: 0 8px 20px #001b3826;
+  }
+
+  .site-header .header-inner .main-nav.is-open {
+    display: flex;
+  }
+
+  .site-header .header-inner .main-nav a {
+    display: flex;
+    min-height: 44px;
+    padding: 10px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--shell-line);
+  }
+}
+
+
+.site-header .brand{display:flex;align-items:center;flex-shrink:0}.site-header .header-inner{display:flex;align-items:center;justify-content:space-between;min-height:76px;max-width:1280px;margin:auto;width:100%}.site-header .header-cta{white-space:nowrap}.hotel-search-identity .hotel-search-name,.hotel-search-identity a{color:var(--business-accent)}.hotel-search-identity .hotel-search-name{overflow-wrap:anywhere}.site-footer{background:#fff;color:var(--business-accent);padding:0;text-align:left;align-items:stretch}.site-footer .footer-inner{display:block;width:100%;max-width:1280px;margin:auto;padding:32px}.site-footer .footer-split{display:grid}.site-footer .footer-main{display:grid}.site-footer .footer-column{display:flex;flex-direction:column}.site-footer .footer-bottom{display:flex;justify-content:space-between}.site-header .hotel-top-navigation .directory-link{margin-left:auto;font-size:13px;color:var(--business-accent)}@media(max-width:767px){.site-header .brand-logo{width:76px;height:76px}.site-header .header-inner{gap:12px}.site-header .header-cta{font-size:12px;padding:9px 12px}.hotel-search-inner{flex-direction:column;align-items:stretch;gap:12px}.hotel-search-identity{text-align:center;flex:auto;min-width:0}.hotel-search-widget{padding:20px}.site-footer .footer-split{grid-template-columns:1fr}.site-footer .footer-inner{padding:24px 20px}.site-footer .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,8 +1,6 @@
 import FAQ from "./components/FAQ";
 import UtilityRail from "./components/UtilityRail";
 import StructuredData from "./components/StructuredData";
-import SiteFooter from "./components/SiteFooter";
-import SiteHeader from "./components/SiteHeader";
 import ServicesGrid from "./components/ServicesGrid";
 import GalleryViewer from "./components/GalleryViewer";
 import ContactSection from "./components/ContactSection";
@@ -12,7 +10,7 @@ import { asset, contact, menus, storePhotos } from "./data/salon";
 export default function Home() {
   return (
     <>
-      <SiteHeader />
+      
       <main id="home"><StructuredData data={{"@type":"NailSalon",name:"Calle 82 Nails & Beauty Spa",telephone:contact.phone,address:contact.address}}/>
         <div className="hero shell">
           <div className="intro">
@@ -32,7 +30,7 @@ export default function Home() {
           </div>
         </section>
         <GalleryViewer photos={storePhotos}/><div className="shell"><FAQ title="Frequently asked questions" items={[{question:"What are your opening hours?",answer:contact.hours},{question:"How can I ask about appointments?",answer:"Call "+contact.phone+" to ask about availability."},{question:"Where can I see prices?",answer:"See the services and prices section above."}]}/></div><ContactSection title="Visit Calle 82" {...contact} />
-      </main><SiteFooter name="Calle 82 Nails & Beauty Spa" links={[{href:"#menu",label:"Services"},{href:"#visit",label:"Contact"},{href:contact.phoneUrl,label:"Call"}]}/>
+      </main>
     </>
   );
 }

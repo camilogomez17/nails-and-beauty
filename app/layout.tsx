@@ -1,3 +1,5 @@
+import {SiteHeader,SiteFooter} from "./components/SiteChrome";
+import "./site-chrome.css";
 import MobileActions from "./components/MobileActions";
 import type { Metadata } from "next";
 import "./globals.css";
@@ -8,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}<MobileActions/></body></html>;
+  return <html lang="en"><body id="top"><SiteHeader/>{children}<SiteFooter/><MobileActions/></body></html>;
 }
