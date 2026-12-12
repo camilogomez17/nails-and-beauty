@@ -3,6 +3,7 @@ import MobileActions from "./components/MobileActions";
 import type { Metadata } from "next";
 import "./globals.css";
 import "./site-chrome.css";
+import "./responsive.css";
 
 export const metadata: Metadata = {
   title: "Calle 82 Nails & Beauty Spa | Services & Prices",
