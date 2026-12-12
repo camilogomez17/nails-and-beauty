@@ -1,3 +1,4 @@
+import InquirySection from "./components/InquirySection";
 import {pageMetadata} from "./data/seo";
 import BusinessContact from "./components/BusinessContact";
 import {location} from "./data/location";
@@ -25,7 +26,7 @@ export default function Home() {
             </ul>
           </div>
         </section></div>
-        <section className="shell content-section" id="appointments" aria-labelledby="appointment-title"><h2 id="appointment-title">Request an appointment</h2><p>Choose a service and call the salon to confirm availability. Appointments are not confirmed online.</p><div className="page-actions">{menus.map(menu=><div key={menu.title}><h3>{menu.title}</h3><a className="button button-outline" href={contact.phoneUrl} aria-label={"Call to request "+menu.title}>Call for {menu.title}</a></div>)}</div><p>{contact.hours}</p></section><GalleryViewer photos={storePhotos}/><div className="shell"><FAQ title="Frequently asked questions" items={[{question:"What are your opening hours?",answer:contact.hours},{question:"How can I ask about appointments?",answer:"Call "+contact.phone+" to ask about availability."},{question:"Where can I see prices?",answer:"See the services and prices section above."}]}/></div><BusinessContact {...location}/>
+        <InquirySection id="appointments" title="Request an appointment" description="Choose a service and call the salon to confirm availability. Appointments are not confirmed online." items={menus.map(menu=>({title:menu.title,href:contact.phoneUrl,action:"Call for "+menu.title,accessibleLabel:"Call to request "+menu.title}))} note={contact.hours}/><GalleryViewer photos={storePhotos}/><div className="shell"><FAQ title="Frequently asked questions" items={[{question:"What are your opening hours?",answer:contact.hours},{question:"How can I ask about appointments?",answer:"Call "+contact.phone+" to ask about availability."},{question:"Where can I see prices?",answer:"See the services and prices section above."}]}/></div><BusinessContact {...location}/>
       </main>
     </>
   );
