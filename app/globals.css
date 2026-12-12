@@ -85,3 +85,12 @@ address { margin-top: .6rem; font-style: normal; }
 .breadcrumbs{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.85rem;color:var(--gold);margin-bottom:1.5rem}.breadcrumbs a{text-decoration:underline}.page-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.page-actions a{display:inline-block;padding:.75rem 1rem;background:var(--gold);color:white}.page-actions a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 
 .mobile-actions{display:none}@media(max-width:640px){body{padding-bottom:calc(4rem + env(safe-area-inset-bottom))}.mobile-actions{position:fixed;z-index:20;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line)}.mobile-actions a{text-align:center;background:var(--navy);color:white;padding:.65rem;font-weight:600}}
+
+/* BlueThree-inspired responsive refinement: preserve local branding. */
+img{max-width:100%}
+.page-actions>* ,.shared-rail>* ,.shared-footer>*{min-width:0}
+.page-actions a,.shared-footer a{overflow-wrap:anywhere}
+.gallery-close,.carousel-controls button,.category-tabs button{min-height:44px;min-width:44px}
+.gallery-dialog{overscroll-behavior:contain}
+@media(max-width:640px){.page-actions{gap:.65rem}.page-actions a{text-align:center}.shared-rail a{flex-basis:100%;min-height:44px}.shared-footer{gap:.85rem}.shared-footer nav{gap:.65rem 1rem}.category-tabs{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:.5rem}.category-tabs button{flex:none;scroll-snap-align:start}.gallery-dialog{padding:.75rem}}
+ .hero>*{min-width:0}.carousel{width:100%;min-width:0;overflow:hidden}.carousel>img{display:block;width:100%;aspect-ratio:16/10;object-position:center}.brand{min-width:0;max-width:100%}.brand img{flex-shrink:0}@media(max-width:760px){.hero{gap:1.25rem}.intro p{max-width:55ch}.visit{align-items:flex-start}.contact-actions{width:100%}.contact-actions a{flex:1;text-align:center;justify-content:center}}
