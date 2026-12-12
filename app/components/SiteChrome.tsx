@@ -3,6 +3,7 @@ import {useState} from "react";
 import {usePathname} from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import SocialLinks from "./SocialLinks";
 import {business} from "../data/chrome";
 export function SiteHeader(){
  const [menuOpen,setMenuOpen]=useState(false);
@@ -18,5 +19,5 @@ export function SiteHeader(){
 }
 export function SiteFooter(){
  const pathname=usePathname();const page=business.links.find(link=>link.href===pathname);
- return <footer className="site-footer"><div className="footer-breadcrumbs"><nav aria-label={business.navLabel} className="footer-breadcrumbs-inner"><ol><li><Link href="/">{business.name}</Link></li>{pathname!=="/"&&page&&<li><span aria-hidden="true">/</span><span aria-current="page">{page.label}</span></li>}</ol></nav></div><div className="footer-inner"><div className="footer-split"><div className="footer-help"><h2>{business.help}</h2><a href={business.action.href}>{business.action.label} ↗</a></div><div className="footer-main"><div className="footer-column">{business.links.map(link=><Link key={link.href} href={link.href}>{link.label}</Link>)}</div><div className="footer-column"><a href={business.directoryUrl}>{business.directoryLabel}</a><a href={business.subtitle.href}>{business.subtitle.label}</a></div></div></div><div className="footer-bottom"><span>{business.name}</span><a href="#top">{business.backTop} ↑</a></div></div></footer>;
+ return <footer className="site-footer"><div className="footer-breadcrumbs"><nav aria-label={business.navLabel} className="footer-breadcrumbs-inner"><ol><li><Link href="/">{business.name}</Link></li>{pathname!=="/"&&page&&<li><span aria-hidden="true">/</span><span aria-current="page">{page.label}</span></li>}</ol></nav></div><div className="footer-inner"><div className="footer-split"><div className="footer-help"><h2>{business.help}</h2><a href={business.action.href}>{business.action.label} ↗</a></div><div className="footer-main"><div className="footer-column">{business.links.map(link=><Link key={link.href} href={link.href}>{link.label}</Link>)}</div><div className="footer-column"><a href={business.directoryUrl}>{business.directoryLabel}</a><a href={business.subtitle.href}>{business.subtitle.label}</a><SocialLinks/></div></div></div><div className="footer-bottom"><span>{business.name}</span><a href="#top">{business.backTop} ↑</a></div></div></footer>;
 }
