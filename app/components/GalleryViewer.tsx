@@ -1,0 +1,2 @@
+import Image from "next/image";
+export default function GalleryViewer({photos}:{photos:{src:string;alt:string}[]}){return <section className="shell section-inner" id="gallery"><h2>Explore the salon</h2><div className="salon-gallery">{photos.map(photo=><a key={photo.src} href={photo.src} aria-label={"Enlarge: "+photo.alt}><Image src={photo.src} alt={photo.alt} width={1448} height={1086} sizes="(max-width: 700px) 100vw, 33vw"/></a>)}</div></section>;}

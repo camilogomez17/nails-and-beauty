@@ -61,3 +61,16 @@ address { margin-top: .6rem; font-style: normal; }
 .carousel { touch-action: pan-y; }
 .carousel > img { object-fit: cover; }
 .contact-actions { display:flex; flex-wrap:wrap; gap:.75rem; }
+
+.shared-rail {display:flex;flex-wrap:wrap;gap:.75rem; padding:1rem 0; border-block:1px solid var(--line,var(--rule));margin-block:1rem;}
+.shared-rail a {display:flex;flex:1 1 12rem;justify-content:space-between;gap:.75rem;padding:.75rem;color:var(--gold);font-weight:600;}
+.shared-rail a:hover,.shared-footer a:hover {text-decoration:underline;}
+.shared-faq {padding-block:2rem;}
+.shared-faq h2 {font:400 clamp(1.7rem,4vw,2.7rem)/1.15 Georgia,serif;margin-bottom:1rem;}
+.shared-faq details {border-top:1px solid var(--line,var(--rule));padding:.9rem 0;}
+.shared-faq summary {cursor:pointer;font-weight:600;}
+.shared-faq p {margin-top:.6rem;max-width:65ch;}
+.shared-footer {display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-top:1px solid var(--line,var(--rule));padding:1.25rem; color:var(--gold);}
+.shared-footer nav {display:flex;flex-wrap:wrap;gap:1rem;}
+
+.salon-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin-top:1rem}.salon-gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}

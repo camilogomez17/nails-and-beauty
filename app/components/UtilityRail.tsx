@@ -1,0 +1,1 @@
+export default function UtilityRail({label,links}:{label:string;links:{href:string;label:string}[]}){return <nav className="shared-rail" aria-label={label}>{links.map(link=><a key={link.href} href={link.href}>{link.label}<span aria-hidden="true">↗</span></a>)}</nav>;}

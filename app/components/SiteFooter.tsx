@@ -1,0 +1,1 @@
+export default function SiteFooter({name,links}:{name:string;links:{href:string;label:string}[]}){return <footer className="shared-footer"><strong>{name}</strong><nav aria-label={name}>{links.map(link=><a key={link.href} href={link.href}>{link.label}</a>)}</nav></footer>;}

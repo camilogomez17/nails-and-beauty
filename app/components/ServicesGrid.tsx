@@ -1,0 +1,2 @@
+import type {MenuItem} from "../data/salon";
+export default function ServicesGrid({menus}:{menus:{title:string;items:MenuItem[]}[]}){return <div className="menu-grid">{menus.map(({title,items})=><section className="menu-card" key={title}><h3>{title}</h3>{title==="Spa pedicure"&&<p className="menu-note">The spa menu lists paraffin wax, callus removal, stone massage, and a regular pedicure.</p>}<dl>{items.map(({name,price,note})=><div className="menu-row" key={name}><dt>{name}{note&&<span>{note}</span>}</dt><dd>{price}</dd></div>)}</dl></section>)}</div>;}

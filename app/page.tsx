@@ -1,23 +1,19 @@
-import Image from "next/image";
+import FAQ from "./components/FAQ";
+import UtilityRail from "./components/UtilityRail";
+import StructuredData from "./components/StructuredData";
+import SiteFooter from "./components/SiteFooter";
+import SiteHeader from "./components/SiteHeader";
+import ServicesGrid from "./components/ServicesGrid";
+import GalleryViewer from "./components/GalleryViewer";
 import ContactSection from "./components/ContactSection";
 import SalonCarousel from "./components/SalonCarousel";
-import { asset, contact, menus } from "./data/salon";
+import { asset, contact, menus, storePhotos } from "./data/salon";
 
 export default function Home() {
   return (
     <>
-      <header className="header shell">
-        <a className="brand" href="#home">
-          <Image src={asset(4)} alt="" width={54} height={54} />
-          <span>Calle 82</span>
-        </a>
-        <nav aria-label="Main navigation">
-          <a href="#menu">Services &amp; prices</a>
-          <a href="#visit">Visit</a>
-          <a href={contact.phoneUrl}>Call for appointments</a>
-        </nav>
-      </header>
-      <main id="home">
+      <SiteHeader />
+      <main id="home"><StructuredData data={{"@type":"NailSalon",name:"Calle 82 Nails & Beauty Spa",telephone:contact.phone,address:contact.address}}/>
         <div className="hero shell">
           <div className="intro">
             <h1>Calle 82<br />Nails &amp; Beauty Spa</h1>
@@ -26,35 +22,17 @@ export default function Home() {
           </div>
           <SalonCarousel />
         </div>
-        <section className="menu-section" id="menu" aria-labelledby="menu-title">
+        <div className="shell"><UtilityRail label="Quick actions" links={[{href:"#menu",label:"Services & prices"},{href:"#gallery",label:"Salon photos"},{href:contact.phoneUrl,label:"Call the salon"}]}/></div><section className="menu-section" id="menu" aria-labelledby="menu-title">
           <div className="shell section-inner">
             <h2 id="menu-title">Services &amp; prices</h2>
-            <div className="menu-grid">
-              {menus.map(({ title, items }) => (
-                <section className="menu-card" key={title}>
-                  <h3>{title}</h3>
-                  {title === "Spa pedicure" && (
-                    <p className="menu-note">The spa menu lists paraffin wax, callus removal, stone massage, and a regular pedicure.</p>
-                  )}
-                  <dl>
-                    {items.map(({ name, price, note }) => (
-                      <div className="menu-row" key={name}>
-                        <dt>{name}{note && <span>{note}</span>}</dt>
-                        <dd>{price}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                </section>
-              ))}
-            </div>
-            <ul className="originals" aria-label="Original menus">
+            <ServicesGrid menus={menus}/><ul className="originals" aria-label="Original menus">
               <li><a href={asset(5)}>Original nail services menu</a></li>
               <li><a href={asset(7)}>Original spa pedicure menu</a></li>
             </ul>
           </div>
         </section>
-        <ContactSection title="Visit Calle 82" {...contact} />
-      </main>
+        <GalleryViewer photos={storePhotos}/><div className="shell"><FAQ title="Frequently asked questions" items={[{question:"What are your opening hours?",answer:contact.hours},{question:"How can I ask about appointments?",answer:"Call "+contact.phone+" to ask about availability."},{question:"Where can I see prices?",answer:"See the services and prices section above."}]}/></div><ContactSection title="Visit Calle 82" {...contact} />
+      </main><SiteFooter name="Calle 82 Nails & Beauty Spa" links={[{href:"#menu",label:"Services"},{href:"#visit",label:"Contact"},{href:contact.phoneUrl,label:"Call"}]}/>
     </>
   );
 }

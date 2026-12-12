@@ -1,0 +1,1 @@
+export default function FAQ({title,items}:{title:string;items:{question:string;answer:string}[]}){return <section className="shared-faq" aria-label={title}><h2>{title}</h2>{items.map(({question,answer})=><details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</section>;}
