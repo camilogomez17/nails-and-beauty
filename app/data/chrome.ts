@@ -13,8 +13,20 @@ export const business = {
       "label": "Services & prices"
     },
     {
-      "href": "/#gallery",
+      "href": "/faq",
+      "label": "Frequently asked questions"
+    },
+    {
+      "href": "/location",
+      "label": "Location"
+    },
+    {
+      "href": "/gallery",
       "label": "Gallery"
+    },
+    {
+      "href": "/salon-information",
+      "label": "Salon information"
     },
     {
       "href": "/contact",
@@ -26,7 +38,7 @@ export const business = {
     "label": "Call salon"
   },
   "subtitle": {
-    "href": "/contact",
+    "href": "/location",
     "label": "82-08 Roosevelt Ave, Jackson Heights, NY 11372, USA"
   },
   "directoryUrl": "https://calle-82-linktree.vercel.app/",
