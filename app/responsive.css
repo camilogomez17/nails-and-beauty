@@ -63,3 +63,17 @@
 @media(max-width:640px){body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}.mobile-actions{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}}
 
 .service-dialog{width:min(520px,calc(100% - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:24px;border:1px solid #ddd;border-radius:8px;background:white;color:#222;overflow:auto}.service-dialog::backdrop{background:rgba(0,0,0,.55)}.service-dialog h2,.service-dialog h3{margin-block:16px}.service-dialog p{margin-block:12px}.detail-action{min-height:44px;text-align:left;text-decoration:underline;text-underline-offset:3px}.service-dialog a{display:inline-block;padding:12px 0;color:var(--business-accent)}
+
+/* Final client-facing polish, after legacy chrome rules. */
+.site-header .header-inner>*{min-width:0}
+.site-header .header-actions{flex-shrink:0}
+.site-header .main-nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:5px}
+.site-header .header-cta{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.hotel-search-name{overflow-wrap:anywhere;line-height:1.2}
+.filmstrip-slide.is-current{min-width:0}
+.google-maps-reviews{min-width:0;overflow-wrap:anywhere}
+.google-maps-review-brand{flex-wrap:wrap}
+.footer-column a{overflow-wrap:anywhere}
+@media(min-width:768px){.site-header .header-inner{flex-wrap:wrap;gap:12px 24px}.site-header .main-nav{flex:1 1 auto;flex-wrap:wrap;justify-content:center}.hotel-search-inner{gap:16px}}
+@media(max-width:767px){.filmstrip-slide.is-current{aspect-ratio:16/10}.filmstrip-slide.is-current img{object-position:center}.category-tabs{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px}.category-tabs button{flex:none;scroll-snap-align:start}.google-maps-reviews{text-align:center;justify-items:center}.google-maps-review-brand{justify-content:center}.site-header .header-actions{max-width:65%}.site-header .header-cta{overflow-wrap:anywhere}.hotel-search-name{font-size:clamp(18px,5vw,28px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
