@@ -18,7 +18,7 @@ export default function Home() {
           <div className="intro">
             <h1>Calle 82<br />Nails &amp; Beauty Spa</h1>
             <p>Manicures, pedicures, acrylic nails, dip powder SNS, and spa nail care.</p>
-            <a className="button" href="#menu">View services &amp; prices <span aria-hidden="true">↓</span></a>
+            <div className="contact-actions"><a className="button" href="#menu">View services &amp; prices <span aria-hidden="true">↓</span></a><a className="button" href={contact.phoneUrl}>Call for appointments</a></div>
           </div>
           <SalonCarousel />
         </div>
