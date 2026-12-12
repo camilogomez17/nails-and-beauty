@@ -17,7 +17,7 @@ export const business = {
       "label": "Gallery"
     },
     {
-      "href": "/#visit",
+      "href": "/contact",
       "label": "Contact"
     }
   ],

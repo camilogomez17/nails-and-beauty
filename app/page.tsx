@@ -1,3 +1,4 @@
+import ServiceTiles from "./components/ServiceTiles";
 import Filmstrip from "./components/Filmstrip";
 import FAQ from "./components/FAQ";
 import UtilityRail from "./components/UtilityRail";
@@ -13,9 +14,9 @@ export default function Home() {
       
       <main id="home" className="hotel-home"><StructuredData data={{"@type":"NailSalon",name:"Calle 82 Nails & Beauty Spa",telephone:contact.phone,address:contact.address}}/>
         <Filmstrip english photos={storePhotos.map(p=>({...p,title:p.alt}))}/>
-        <div className="shell"><UtilityRail label="Quick actions" links={[{href:"#menu",label:"Services & prices"},{href:"#gallery",label:"Salon photos"},{href:contact.phoneUrl,label:"Call the salon"}]}/></div><div className="hotel-overview-split"><div className="hotel-overview-info"><section className="filmstrip-intro"><h2>Calle 82 Nails &amp; Beauty Spa</h2><p>Manicures, pedicures, acrylic nails, dip powder SNS, and spa nail care.</p><div className="home-intro-actions"><a className="button button-dark" href={contact.phoneUrl}>Call for appointments</a><a className="button button-outline" href="/services">Explore services</a></div></section></div><section className="services-section menu-section" id="menu" aria-labelledby="menu-title">
+        <UtilityRail label="Salon information" groups={[{label:"Contact",icon:"☎",items:[{label:"Call",value:contact.phone,href:contact.phoneUrl}]},{label:"Hours",icon:"◷",items:[{label:"Opening hours",value:contact.hours}]},{label:"Location",icon:"⌖",items:[{label:"Address",value:contact.address,href:"/contact"}]}]}/><div className="hotel-overview-split"><div className="hotel-overview-info"><section className="filmstrip-intro"><h2>Calle 82 Nails &amp; Beauty Spa</h2><p>Manicures, pedicures, acrylic nails, dip powder SNS, and spa nail care.</p><div className="home-intro-actions"><a className="button button-dark" href={contact.phoneUrl}>Call for appointments</a><a className="button button-outline" href="/services">Explore services</a></div></section></div><section className="services-section menu-section" id="menu" aria-labelledby="menu-title">
           <div className="shell section-inner">
-            <h2 id="menu-title">Services &amp; prices</h2>
+            <ServiceTiles title="Our services" items={menus.map(m=>({name:m.title,icon:"service"}))} href="/services" action="All services"/><h2 id="menu-title">Services &amp; prices</h2>
             <ServicesGrid menus={menus}/><div className="page-actions"><a href="/services">Explore all services</a></div><ul className="originals" aria-label="Original menus">
               <li><a href={asset(5)}>Original nail services menu</a></li>
               <li><a href={asset(7)}>Original spa pedicure menu</a></li>
