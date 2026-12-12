@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ContactSection from "./components/ContactSection";
 import SalonCarousel from "./components/SalonCarousel";
 import { asset, contact, menus } from "./data/salon";
 
@@ -13,6 +14,7 @@ export default function Home() {
         <nav aria-label="Main navigation">
           <a href="#menu">Services &amp; prices</a>
           <a href="#visit">Visit</a>
+          <a href={contact.phoneUrl}>Call for appointments</a>
         </nav>
       </header>
       <main id="home">
@@ -51,14 +53,7 @@ export default function Home() {
             </ul>
           </div>
         </section>
-        <section className="shell section-inner visit" id="visit" aria-labelledby="visit-title">
-          <div>
-            <h2 id="visit-title">Visit Calle 82</h2>
-            <address>{contact.address}</address>
-            <p>{contact.hours}</p>
-          </div>
-          <a className="button" href={contact.phoneUrl}>Call {contact.phone}</a>
-        </section>
+        <ContactSection title="Visit Calle 82" {...contact} />
       </main>
     </>
   );

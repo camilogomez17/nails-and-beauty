@@ -1,0 +1,3 @@
+export default function ContactSection({title,address,hours,phone,phoneUrl,directionsLabel="Get directions",callLabel="Call"}:{title:string;address:string;hours:string;phone:string;phoneUrl:string;directionsLabel?:string;callLabel?:string}) {
+  return <section className="shell section-inner visit" id="visit" aria-labelledby="visit-title"><div><h2 id="visit-title">{title}</h2><address>{address}</address><p>{hours}</p></div><div className="contact-actions"><a className="button" href={phoneUrl}>{callLabel} {phone}</a><a className="button" href={"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(address)}>{directionsLabel}</a></div></section>;
+}

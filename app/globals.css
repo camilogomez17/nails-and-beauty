@@ -57,3 +57,7 @@ address { margin-top: .6rem; font-style: normal; }
 @media (max-width: 560px) {
   .menu-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+.carousel { touch-action: pan-y; }
+.carousel > img { object-fit: cover; }
+.contact-actions { display:flex; flex-wrap:wrap; gap:.75rem; }
