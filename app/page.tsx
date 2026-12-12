@@ -25,7 +25,7 @@ export default function Home() {
         <div className="shell"><UtilityRail label="Quick actions" links={[{href:"#menu",label:"Services & prices"},{href:"#gallery",label:"Salon photos"},{href:contact.phoneUrl,label:"Call the salon"}]}/></div><section className="menu-section" id="menu" aria-labelledby="menu-title">
           <div className="shell section-inner">
             <h2 id="menu-title">Services &amp; prices</h2>
-            <ServicesGrid menus={menus}/><ul className="originals" aria-label="Original menus">
+            <ServicesGrid menus={menus}/><div className="page-actions"><a href="/services">Explore all services</a></div><ul className="originals" aria-label="Original menus">
               <li><a href={asset(5)}>Original nail services menu</a></li>
               <li><a href={asset(7)}>Original spa pedicure menu</a></li>
             </ul>
