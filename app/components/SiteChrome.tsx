@@ -10,8 +10,8 @@ export function SiteHeader(){
  const [menuOpen,setMenuOpen]=useState(false);
  const pathname=usePathname();
  return <>
- <header className="site-header">
- <div className="hotel-top-navigation"><button className="menu-toggle" type="button" aria-label={menuOpen?business.closeMenu:business.openMenu} aria-expanded={menuOpen} aria-controls="main-navigation" onClick={()=>setMenuOpen(!menuOpen)}><span></span><span></span><span></span></button><a className="directory-link" href={business.directoryUrl}>{business.directoryLabel}</a></div>
+ <header className="site-header" onKeyDown={event=>{if(event.key==="Escape"&&menuOpen){setMenuOpen(false);event.currentTarget.querySelector<HTMLButtonElement>(".menu-toggle")?.focus()}}}>
+ <div className="hotel-top-navigation"><button className="menu-toggle" type="button" aria-label={menuOpen?business.closeMenu:business.openMenu} aria-expanded={menuOpen} aria-controls="main-navigation" onClick={()=>setMenuOpen(open=>!open)}><span></span><span></span><span></span></button><a className="directory-link" href={business.directoryUrl}>{business.directoryLabel}</a></div>
  <div className="header-inner"><Link className="brand" href="/" aria-label={business.name} onClick={()=>setMenuOpen(false)}><Image className="brand-logo" src={business.logo} alt={business.name} width={88} height={88} unoptimized/></Link>
  <nav className={menuOpen?"main-nav is-open":"main-nav"} id="main-navigation" aria-label={business.navLabel}>{business.links.map(link=><Link key={link.href} href={link.href} aria-current={pathname===link.href?"page":undefined} onClick={()=>setMenuOpen(false)}>{link.label}</Link>)}</nav>
  <div className="header-actions"><a className="header-cta" href={business.action.href}>{business.action.label} <span aria-hidden="true">↗</span></a></div></div></header>
