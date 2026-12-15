@@ -158,3 +158,9 @@ main .home-intro-actions .button-outline{background:transparent;color:var(--navy
 .hotel-overview-split .amenities-content .hotel-amenity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:16px;align-items:stretch}
 .hotel-overview-split .hotel-amenity-grid .hotel-amenity-item{width:100%;min-width:0;min-height:96px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
 .hotel-overview-split .hotel-amenity-item span{max-width:100%;overflow-wrap:anywhere}
+
+/* Keep the header call action clear of the business name and address. */
+.site-header .header-inner{height:auto;padding-block:16px;gap:16px}
+.site-header .header-actions{display:flex;align-items:center;align-self:center}
+.site-header + .hotel-search-widget{margin-top:16px;padding-block:24px}
+@media(max-width:767px){.site-header .header-inner{padding:16px;gap:12px}.site-header + .hotel-search-widget{margin-top:12px;padding:20px 16px}.hotel-search-identity{flex:0 1 auto}}
