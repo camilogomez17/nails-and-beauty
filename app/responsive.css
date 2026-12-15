@@ -92,3 +92,62 @@ main p{line-height:1.65}
 .site-footer .footer-help h2,.site-footer .footer-column h3{color:inherit}
 main :is(a,button):focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:767px){.business-contact .contact-actions .button{flex:1 1 140px}.section-heading h2{font-size:clamp(24px,6vw,32px)}.hotel-overview-split .filmstrip-intro,.hotel-overview-split>.services-section{padding-block:var(--section-space)}}
+
+/* Salon content rhythm and responsive layout. */
+main:is(.section-inner,.content-section){padding-block:clamp(28px,5vw,64px)}
+main:is(.section-inner,.content-section)>h1{margin-bottom:24px}
+main :is(.section-inner,.content-section,.filmstrip-intro) h2+p{margin-top:14px}
+main p+p{margin-top:12px}
+main .page-actions,main .home-intro-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+main .page-actions a,main .home-intro-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center;border-radius:4px;padding:10px 16px}
+main .home-intro-actions .button-outline{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+.hotel-overview-split>.services-section .shell{width:100%;padding-inline:0}
+.hotel-overview-split>.services-section .section-inner{padding-block:0}
+.amenities-content{margin-bottom:32px}
+.amenities-action{margin-top:24px}
+.hotel-amenity-item{min-width:0;overflow-wrap:anywhere}
+.menu-grid{gap:clamp(12px,2vw,24px)}
+.menu-card{min-width:0;border-radius:6px;padding:clamp(16px,2vw,24px)}
+.menu-card h3{margin-bottom:16px}
+.menu-card .menu-note{margin-bottom:16px}
+.menu-row{align-items:start;gap:8px 12px;padding-block:12px}
+.menu-row dt{min-width:0;overflow-wrap:anywhere}
+.menu-row dd{padding-top:10px;line-height:1.5}
+.menu-row .detail-action{display:block;min-height:44px;padding:8px 0;text-align:left;line-height:1.4;overflow-wrap:anywhere}
+.menu-row dt span{margin-top:6px}
+.category-tabs{margin-block:20px 24px;gap:10px}
+.category-tabs button{min-height:44px;white-space:normal;border-radius:4px}
+.originals{margin-top:24px;gap:8px 20px}
+.originals a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+#appointments .page-actions>div{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:16px;border:1px solid var(--line);border-radius:6px;min-width:0}
+#appointments .page-actions>div a{margin-top:auto}
+#appointments .page-actions+p{margin-top:24px}
+#gallery .gallery-grid{margin-top:24px;gap:12px}
+#gallery .gallery-grid li{min-width:0;overflow:hidden;border-radius:6px}
+#gallery .gallery-dialog p{margin-top:16px}
+#gallery .gallery-dialog .carousel-controls{margin-top:12px}
+.shared-faq .faq-item{padding-block:12px}
+.shared-faq .faq-item button{min-height:44px;gap:16px}
+.shared-faq .faq-item p{margin-top:12px;padding-bottom:8px}
+.contact-overview-grid>div{min-width:0}
+.contact-overview-grid h3+address{margin-top:12px}
+.business-contact .contact-actions{margin-block:20px}
+.business-contact .google-maps-reviews,.business-contact .business-socials{margin-top:24px}
+.google-maps-reviews a,.business-socials a,.location-directions a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.business-socials h3{margin-bottom:12px}
+.business-socials ul{display:flex;flex-wrap:wrap;gap:8px 16px}
+.hotel-location-wide{margin-top:16px}
+.location-directions{display:flex;flex-wrap:wrap;gap:12px;padding-block:16px}
+.hotel-search-identity .hotel-search-name{margin-bottom:12px;color:var(--business-accent)}
+.hotel-search-identity a,.filmstrip-arrow{color:var(--business-accent)}
+.hotel-utility-inner>div{min-width:0;flex:1}
+.utility-contact>div{gap:8px}
+.utility-contact a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer .footer-help h2{margin-bottom:16px}
+.site-footer .footer-help>a,.site-footer .footer-column a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer .footer-column{gap:12px}
+.service-dialog h2{font-size:clamp(1.4rem,4vw,2rem)}
+.service-dialog>a{display:inline-flex;align-items:center;min-height:44px;margin-top:12px}
+@media(min-width:768px) and (max-width:1100px){.hotel-overview-split .menu-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:767px){.site-footer .footer-split,.site-footer .footer-split .footer-main{grid-template-columns:minmax(0,1fr);gap:20px}.site-footer .footer-column{gap:6px}.category-tabs{flex-wrap:wrap;overflow:visible}.category-tabs button{flex:0 1 auto;max-width:100%}.hotel-overview-split .filmstrip-intro{padding-inline:16px}.hotel-overview-split>.services-section{padding-inline:16px}#appointments .page-actions{grid-template-columns:minmax(0,1fr)!important}.contact-overview-grid{gap:24px}.hotel-search-widget{padding:12px 16px}#gallery .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.mobile-actions a{min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;line-height:1.25;overflow-wrap:anywhere}body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
