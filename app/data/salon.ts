@@ -1,3 +1,5 @@
+import {location} from "./location";
+
 export const asset = (number: number) => `/nails-and-spa/nails_and_spa_${number}.jpeg`;
 
 export const storePhotos = [
@@ -9,8 +11,8 @@ export const storePhotos = [
 export const contact = {
   phone: "(929) 523-7869",
   phoneUrl: "tel:+19295237869",
-  address: "82-08 Roosevelt Ave.",
-  hours: "Every day, 9:00 a.m.–8:00 p.m.",
+  address: location.address,
+  hours: location.hours,
 };
 
 export type MenuItem = { name: string; price: string; note?: string };
