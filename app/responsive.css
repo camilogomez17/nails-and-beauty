@@ -230,19 +230,38 @@ main .home-intro-actions .button-outline{background:transparent;color:var(--navy
 .business-utility-rail .utility-contact a,.business-utility-rail .google-maps-reviews a{display:inline;min-height:0}
 .business-utility-rail a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .business-utility-rail .google-maps-reviews a{font-size:13px}
-@media(max-width:1000px){
- .business-utility-rail .hotel-utility-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;padding:16px 24px}
- .business-utility-rail .hotel-utility-inner>*{padding-inline:0}
- .business-utility-rail .hotel-utility-inner>*+*{border-left:0}
- .business-utility-rail .utility-mobile-review-sources{grid-column:1/-1;padding-bottom:12px;border-bottom:1px solid var(--line)}
+/* Center the review brand, rating and link in standalone cards at every width. */
+.google-maps-reviews{justify-items:center;text-align:center}
+.google-maps-review-brand{justify-content:center}
+.google-maps-reviews a{justify-content:center}
+
+/* Match BlueThree's three-tab utility rail on mobile and tablet. */
+.hotel-home .business-utility-mobile{display:none;background:#e9eff3;border-block:1px solid var(--line);color:var(--navy)}
+.business-utility-mobile .hotel-utility-tabs{border-color:var(--line)}
+.business-utility-mobile .hotel-utility-tabs button{color:var(--business-accent);min-height:58px;padding:6px 8px 4px;gap:4px;min-width:0}
+.business-utility-mobile .hotel-utility-tabs button.is-active{border-bottom-color:var(--business-accent)}
+.business-utility-mobile .hotel-utility-tabs button:focus-visible,.business-utility-mobile .hotel-utility-panel:focus-visible{outline:2px solid var(--business-accent);outline-offset:-3px}
+.business-utility-mobile .hotel-utility-tabs svg{flex-shrink:0}
+.hotel-home .business-utility-mobile .hotel-utility-panel{padding:10px 16px;min-height:44px}
+.business-utility-mobile .hotel-utility-panel[hidden]{display:none}
+.business-utility-mobile .utility-mobile-review-sources{display:flex;justify-content:center;align-items:center}
+.hotel-home .business-utility-mobile .google-maps-reviews.is-compact{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;border:0;border-radius:0;background:transparent;margin:0;padding:0;font-size:14px}
+.business-utility-mobile .google-maps-review-brand{font-size:16px;color:var(--business-accent)}
+.business-utility-mobile .utility-mobile-contact,.business-utility-mobile .utility-mobile-times{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 24px;font-size:14px;line-height:1.4}
+.business-utility-mobile :is(.utility-mobile-contact,.utility-mobile-times)>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 8px;min-width:0;max-width:100%}
+.business-utility-mobile :is(.utility-mobile-contact,.utility-mobile-times)>div strong{font-weight:700}
+.business-utility-mobile a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;color:var(--business-accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.business-utility-mobile a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.business-utility-mobile .google-maps-reviews a{font-size:13px}
+@media(max-width:1023px){
+ .hotel-home .hotel-utility-rail.business-utility-rail{display:none}
+ .hotel-home .business-utility-mobile{display:block}
 }
-@media(max-width:600px){
- .business-utility-rail .hotel-utility-inner{grid-template-columns:minmax(0,1fr);gap:12px;padding:16px;font-size:14px}
- .business-utility-rail .utility-contact,.business-utility-rail .utility-times{gap:6px}
- .business-utility-rail :is(.utility-contact,.utility-times)>div{grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center}
- .business-utility-rail .utility-times{border-top:1px solid var(--line);padding-top:12px}
- .business-utility-rail a{display:inline-flex!important;align-items:center;min-height:44px!important}
- .hotel-home .business-utility-rail .google-maps-reviews.is-compact{gap:2px}
+@media(max-width:480px){
+ .business-utility-mobile :is(.utility-mobile-contact,.utility-mobile-times){flex-direction:column;gap:2px}
+ .business-utility-mobile :is(.utility-mobile-contact,.utility-mobile-times)>div{width:100%}
+ .business-utility-mobile .utility-mobile-contact>div:last-child{flex-direction:column;gap:0}
+ .business-utility-mobile .utility-mobile-contact>div:last-child a{min-height:44px}
 }
 
 /* Use a font-independent external-link indicator. */
