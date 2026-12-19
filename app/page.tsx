@@ -10,7 +10,7 @@ import QuickInfo from "./components/QuickInfo";
 import StructuredData from "./components/StructuredData";
 import ServicesGrid from "./components/ServicesGrid";
 import GalleryViewer from "./components/GalleryViewer";
-import { asset, contact, menus, storePhotos } from "./data/salon";
+import { contact, menus, storePhotos } from "./data/salon";
 
 export default function Home() {
   return (
@@ -47,10 +47,6 @@ export default function Home() {
           <h2 id="menu-title">Services &amp; prices</h2>
           <ServicesGrid menus={menus}/>
           <div className="page-actions"><a href="/services">View full service menu</a></div>
-          <ul className="originals" aria-label="Original menus">
-            <li><a href={asset(5)}>Original nail services menu</a></li>
-            <li><a href={asset(7)}>Original spa pedicure menu</a></li>
-          </ul>
         </section>
         <section className="appointment-call shell" id="appointments">
           <div><h2>Book an appointment</h2><p>Call the salon directly to confirm availability and final prices.</p></div><a className="button button-dark" href={contact.phoneUrl}>Call {contact.phone}</a>
