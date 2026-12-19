@@ -1,3 +1,4 @@
+import SocialLinks from "./components/SocialLinks";
 import {siteMetadata} from "./data/seo";
 import {SiteHeader,SiteFooter} from "./components/SiteChrome";
 import MobileActions from "./components/MobileActions";
@@ -13,5 +14,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body id="top"><a className="skip-link" href="#main-content">Skip to content</a><SiteHeader/>{children}<SiteFooter/><MobileActions/></body></html>;
+  return <html lang="en"><body id="top"><a className="skip-link" href="#main-content">Skip to content</a><SiteHeader/>{children}<SocialLinks/><SiteFooter/><MobileActions/></body></html>;
 }

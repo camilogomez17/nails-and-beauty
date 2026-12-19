@@ -171,3 +171,46 @@ main .home-intro-actions .button-outline{background:transparent;color:var(--navy
 #main-content:focus{outline:none}
 
 .business-contact .section-heading h1{font-family:Georgia,serif;font-size:clamp(24px,4vw,36px);font-weight:400;line-height:1.2;color:var(--business-accent)}
+
+/* Client layout: contact information visible together, without tab switching. */
+.quick-info{padding:clamp(16px,3vw,32px);background:var(--cream);border-block:1px solid var(--line)}
+.quick-info-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:1280px;margin:auto}
+.quick-info-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:clamp(14px,2vw,22px);min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;color:var(--business-accent)}
+.quick-info-card h2{font-size:1.125rem;margin:0}
+.quick-info-card p{font-size:.95rem;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.quick-info-card a{display:flex;align-items:center;justify-content:center;min-height:44px;width:100%;margin-top:auto;padding:10px 12px;background:var(--business-accent);color:#fff;border:1px solid var(--business-accent);border-radius:4px;font-weight:600;text-align:center;overflow-wrap:anywhere}
+.quick-info-card a:hover{text-decoration:underline;text-underline-offset:3px}
+.client-intro{max-width:1120px;margin:auto;text-align:center;padding:clamp(24px,4vw,48px) 20px}
+.client-intro h1{font:700 clamp(1.75rem,4vw,2.75rem)/1.2 var(--site-font);color:var(--business-accent);margin-bottom:14px;text-wrap:balance}
+.client-intro p{max-width:750px;margin-inline:auto}
+.client-intro .home-intro-actions{justify-content:center}
+.client-catalog{max-width:1280px;width:100%;margin-inline:auto;padding:clamp(24px,4vw,48px) clamp(16px,3vw,40px)}
+.client-catalog>h2{font-size:clamp(1.5rem,3vw,2.25rem);margin-bottom:16px}
+.client-catalog .page-actions{justify-content:center}
+.social-section{background:var(--cream);border-block:1px solid var(--line);padding:clamp(32px,5vw,56px) 16px;text-align:center;color:var(--business-accent)}
+.social-section h2{font:700 clamp(1.5rem,3vw,2rem)/1.2 var(--site-font);margin:0 0 20px}
+.social-section ul{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0}
+.social-section a{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 20px;border:1px solid var(--business-accent);border-radius:6px;min-width:140px;min-height:44px;background:var(--paper);color:var(--business-accent);font-weight:600}
+.social-section a:hover{background:var(--business-accent);color:#fff}
+.social-section a:focus-visible,.quick-info a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:900px){.quick-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.quick-info-grid{gap:8px}.quick-info-card{padding:12px 8px}.quick-info-card h2{font-size:.98rem}.quick-info-card p,.quick-info-card a{font-size:.85rem}.social-section li{width:100%}.social-section a{width:min(100%,320px)}}
+
+/* Full-width, readable price list on the homepage and the services page. */
+.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:20px}
+.menu-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:0}
+.menu-card h3{font:700 1.3rem/1.3 var(--site-font);background:var(--navy);color:white;padding:16px 20px;margin:0}
+.menu-card dl{padding:0 20px}
+.menu-card .menu-note{padding:12px 20px 0;margin:0;font-size:.9rem;color:var(--muted)}
+.menu-card .menu-row{align-items:center;padding:10px 0;gap:12px}
+.menu-card .menu-row:first-child{border-top:0}
+.menu-card .menu-row dd{font-size:1.05rem;font-weight:700;padding-top:0;text-align:right}
+.menu-card .menu-row .detail-action{font-weight:600;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.menu-card .menu-call{display:flex;align-items:center;justify-content:center;min-height:44px;margin:12px 20px 20px;padding:10px 16px;background:var(--navy);color:white;border-radius:4px;font-weight:600;text-align:center}
+.menu-section .category-tabs{justify-content:center}
+.menu-section .originals{justify-content:center}
+.appointment-call{margin:16px auto 48px;padding:clamp(20px,4vw,32px);display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--cream);border:1px solid var(--line);border-radius:8px}
+.appointment-call h2{margin-bottom:10px}
+.appointment-call a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+@media(max-width:800px){.menu-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.appointment-call{flex-direction:column;align-items:stretch;text-align:center}.menu-card h3{padding-inline:16px}.menu-card dl{padding-inline:16px}.menu-card .menu-call{margin-inline:16px}}
