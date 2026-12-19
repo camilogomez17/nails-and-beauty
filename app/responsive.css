@@ -172,14 +172,7 @@ main .home-intro-actions .button-outline{background:transparent;color:var(--navy
 
 .business-contact .section-heading h1{font-family:Georgia,serif;font-size:clamp(24px,4vw,36px);font-weight:400;line-height:1.2;color:var(--business-accent)}
 
-/* Client layout: contact information visible together, without tab switching. */
-.quick-info{padding:clamp(16px,3vw,32px);background:var(--cream);border-block:1px solid var(--line)}
-.quick-info-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:1280px;margin:auto}
-.quick-info-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:clamp(14px,2vw,22px);min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;color:var(--business-accent)}
-.quick-info-card h2{font-size:1.125rem;margin:0}
-.quick-info-card p{font-size:.95rem;line-height:1.5;margin:0;overflow-wrap:anywhere}
-.quick-info-card a{display:flex;align-items:center;justify-content:center;min-height:44px;width:100%;margin-top:auto;padding:10px 12px;background:var(--business-accent);color:#fff;border:1px solid var(--business-accent);border-radius:4px;font-weight:600;text-align:center;overflow-wrap:anywhere}
-.quick-info-card a:hover{text-decoration:underline;text-underline-offset:3px}
+/* Client layout */
 .client-intro{max-width:1120px;margin:auto;text-align:center;padding:clamp(24px,4vw,48px) 20px}
 .client-intro h1{font:700 clamp(1.75rem,4vw,2.75rem)/1.2 var(--site-font);color:var(--business-accent);margin-bottom:14px;text-wrap:balance}
 .client-intro p{max-width:750px;margin-inline:auto}
@@ -192,9 +185,8 @@ main .home-intro-actions .button-outline{background:transparent;color:var(--navy
 .social-section ul{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0}
 .social-section a{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 20px;border:1px solid var(--business-accent);border-radius:6px;min-width:140px;min-height:44px;background:var(--paper);color:var(--business-accent);font-weight:600}
 .social-section a:hover{background:var(--business-accent);color:#fff}
-.social-section a:focus-visible,.quick-info a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-@media(max-width:900px){.quick-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:380px){.quick-info-grid{gap:8px}.quick-info-card{padding:12px 8px}.quick-info-card h2{font-size:.98rem}.quick-info-card p,.quick-info-card a{font-size:.85rem}.social-section li{width:100%}.social-section a{width:min(100%,320px)}}
+.social-section a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:380px){.social-section li{width:100%}.social-section a{width:min(100%,320px)}}
 
 /* Full-width, readable price list on the homepage and the services page. */
 .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:20px}
@@ -214,3 +206,46 @@ main .home-intro-actions .button-outline{background:transparent;color:var(--navy
 .appointment-call a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 @media(max-width:800px){.menu-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.appointment-call{flex-direction:column;align-items:stretch;text-align:center}.menu-card h3{padding-inline:16px}.menu-card dl{padding-inline:16px}.menu-card .menu-call{margin-inline:16px}}
+
+/* Hotel BlueThree information rail, adapted to a local business. */
+.hotel-home .hotel-utility-rail.business-utility-rail{display:block;background:#e9eff3;border-block:1px solid var(--line)}
+.business-utility-rail .hotel-utility-inner{display:grid;grid-template-columns:minmax(120px,.8fr) minmax(0,1.75fr) minmax(0,1.25fr);align-items:center;gap:0;width:100%;max-width:1280px;margin-inline:auto;padding:14px 24px;font-size:14px;line-height:1.45}
+.business-utility-rail .hotel-utility-inner>*{min-width:0;padding-inline:24px}
+.business-utility-rail .hotel-utility-inner>*:first-child{padding-left:0}
+.business-utility-rail .hotel-utility-inner>*:last-child{padding-right:0}
+.business-utility-rail .hotel-utility-inner>*+*{border-left:1px solid var(--line)}
+.business-utility-rail .utility-mobile-review-sources{display:flex;align-items:center;justify-content:center}
+.google-maps-review-brand{display:flex;align-items:center;gap:6px;line-height:1.2}
+.google-maps-review-brand img{flex-shrink:0;object-fit:contain}
+.google-maps-review-score{display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.google-maps-review-stars{color:#c99a16;position:relative;display:inline-block;font-size:17px;letter-spacing:1px;line-height:1}
+.review-stars-empty{color:#8b8b8b}
+.review-stars-filled{position:absolute;inset:0 auto 0 0;color:#9b6800;white-space:nowrap;overflow:hidden}
+.hotel-home .business-utility-rail .google-maps-reviews.is-compact{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;text-align:center;border:0;border-radius:0;background:transparent;margin:0;padding:0;font-size:14px}
+.business-utility-rail .google-maps-review-brand{font-size:16px;color:var(--business-accent)}
+.business-utility-rail .utility-contact,.business-utility-rail .utility-times{display:grid;gap:8px;align-items:start;justify-content:stretch}
+.business-utility-rail :is(.utility-contact,.utility-times)>div{display:grid;grid-template-columns:minmax(68px,auto) minmax(0,1fr);gap:8px;align-items:baseline;min-width:0;white-space:normal}
+.business-utility-rail strong{font-weight:700}
+.business-utility-rail a{color:var(--business-accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.business-utility-rail .utility-contact a,.business-utility-rail .google-maps-reviews a{display:inline;min-height:0}
+.business-utility-rail a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.business-utility-rail .google-maps-reviews a{font-size:13px}
+@media(max-width:1000px){
+ .business-utility-rail .hotel-utility-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;padding:16px 24px}
+ .business-utility-rail .hotel-utility-inner>*{padding-inline:0}
+ .business-utility-rail .hotel-utility-inner>*+*{border-left:0}
+ .business-utility-rail .utility-mobile-review-sources{grid-column:1/-1;padding-bottom:12px;border-bottom:1px solid var(--line)}
+}
+@media(max-width:600px){
+ .business-utility-rail .hotel-utility-inner{grid-template-columns:minmax(0,1fr);gap:12px;padding:16px;font-size:14px}
+ .business-utility-rail .utility-contact,.business-utility-rail .utility-times{gap:6px}
+ .business-utility-rail :is(.utility-contact,.utility-times)>div{grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center}
+ .business-utility-rail .utility-times{border-top:1px solid var(--line);padding-top:12px}
+ .business-utility-rail a{display:inline-flex!important;align-items:center;min-height:44px!important}
+ .hotel-home .business-utility-rail .google-maps-reviews.is-compact{gap:2px}
+}
+
+/* Use a font-independent external-link indicator. */
+.review-external-arrow{display:inline-block;position:relative;width:.72em;height:.72em;flex:none;vertical-align:baseline;margin-left:.15em}
+.review-external-arrow::before{content:"";position:absolute;right:0;top:0;width:.48em;height:.48em;border-top:1px solid currentColor;border-right:1px solid currentColor}
+.review-external-arrow::after{content:"";position:absolute;left:0;bottom:0;width:.88em;border-top:1px solid currentColor;transform:rotate(-45deg);transform-origin:left center}

@@ -37,12 +37,7 @@ export default function Home() {
         sameAs: socials.map(social => social.url),
       }}/>
         <div id="home"><Filmstrip english photos={storePhotos.map(p=>({...p,title:p.alt}))}/></div>
-        <QuickInfo label="Salon information" items={[
-          {title:"Contact",detail:contact.phone+" · "+contact.hours,action:"Call salon",href:contact.phoneUrl,icon:"phone"},
-          {title:"Services",detail:"Manicure, pedicure and spa services",action:"View services & prices",href:"/services",icon:"services"},
-          {title:"Address",detail:location.address,action:"Get directions",href:directionsUrl,icon:"location",external:true},
-          {title:"Reviews",detail:"Customer reviews on Google",action:"Read reviews",href:places[0].listing ?? directionsUrl,icon:"reviews",external:true},
-        ]}/>
+        <QuickInfo/>
         <section className="client-intro">
           <h1>Calle 82 Nails &amp; Beauty Spa</h1>
           <p>Manicures, pedicures, acrylic nails, dip powder SNS and spa nail care.</p>
