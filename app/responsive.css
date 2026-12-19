@@ -268,3 +268,10 @@ main .home-intro-actions .button-outline{background:transparent;color:var(--navy
 .review-external-arrow{display:inline-block;position:relative;width:.72em;height:.72em;flex:none;vertical-align:baseline;margin-left:.15em}
 .review-external-arrow::before{content:"";position:absolute;right:0;top:0;width:.48em;height:.48em;border-top:1px solid currentColor;border-right:1px solid currentColor}
 .review-external-arrow::after{content:"";position:absolute;left:0;bottom:0;width:.88em;border-top:1px solid currentColor;transform:rotate(-45deg);transform-origin:left center}
+
+/* Directions on the standalone location page. */
+.directions-card{margin-top:16px;padding:clamp(16px,3vw,24px);border:1px solid var(--line);border-radius:8px;background:var(--paper);display:grid;justify-items:start;gap:12px}
+.directions-card h3{color:var(--business-accent);font-weight:700;font-size:1.25rem}
+.directions-card p{margin:0}
+.directions-card a.button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;max-width:100%;padding:10px 16px;background:var(--business-accent);color:white;border-radius:4px;text-align:center;text-decoration:none;white-space:normal;overflow-wrap:anywhere}
+.directions-card a.button:focus-visible{outline:2px solid var(--business-accent);outline-offset:3px}
